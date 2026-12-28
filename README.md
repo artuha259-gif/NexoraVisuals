@@ -1,7 +1,7 @@
 # NEXORA VISUALS (Fabric 1.21.4, Java 21)
 
 ## Сборка
-Нужны JDK 21 и Gradle 8.12: `gradle build`. Готовый файл: `build/libs/nexora-visuals-1.0.0.jar`.
+Нужна JDK 21: `./gradlew build` (Windows: `gradlew.bat build`). Готовый файл: `build/libs/nexora-visuals-1.0.0.jar`.
 Без установки: загрузите содержимое папки (вместе с .github) в репозиторий GitHub,
 откройте Actions и скачайте artifact после сборки.
 
